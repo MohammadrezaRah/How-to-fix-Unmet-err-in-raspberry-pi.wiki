@@ -1,7 +1,7 @@
 Welcome to the How-to-fix-Unmet-err-in-raspberry-pi wiki!
 
 ---
-This guide will help you fix **Unmet** on your Raspberry Pi.
+This guide will help you fix **Unmet ERR** on your Raspberry Pi.
 
 ---
 
