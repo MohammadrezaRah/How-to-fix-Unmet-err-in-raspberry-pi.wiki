@@ -21,7 +21,7 @@ This guide will help you fix **Unmet** on your Raspberry Pi.
 curl -L https://raw.githubusercontent.com/MohammadrezaRah/How-to-fix-Unmet-err-in-raspberry-pi/refs/heads/main/status -o status
 ```
 
-### 2. Then Replace It 
+### 2. Replace It 
 ```bash
 sudo cp /home/abed/status /var/lib/dpkg/status
 sudo chown root:root /var/lib/dpkg/status
