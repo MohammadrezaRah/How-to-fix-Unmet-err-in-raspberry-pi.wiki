@@ -49,7 +49,7 @@ sudo reboot
 ```
 ---
 
-> These commands will fix the PROBLEM.
+These commands will fix the PROBLEM.
 
 ---
 
