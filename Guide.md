@@ -36,7 +36,7 @@ sudo apt upgrade -y
 > After running, you will get the error again. don't worry it's a part of proccess
 
 
-### 4. Run apt --fix-broken install
+### 4. Going to fix-broken install
 ```bash
 sudo apt --fix-broken install
 ```
